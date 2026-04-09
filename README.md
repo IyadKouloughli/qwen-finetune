@@ -50,10 +50,8 @@ def sum_even(numbers):
 ## Project Structure
 
 ```
-Qwen2.5-Coder-1.5B-QLoRA-Finetuning/
+qwen-finetune/
 ├── requirements.txt          — pip dependencies
-├── README.md                 — this file
-├── .gitignore                — git ignore rules
 ├── src/
 │   ├── config.py             — all hyperparameters and paths in one place
 │   ├── model_utils.py        — load model in 4-bit, apply LoRA adapters
@@ -65,11 +63,11 @@ Qwen2.5-Coder-1.5B-QLoRA-Finetuning/
 ├── notebooks/
 │   └── colab_runner.ipynb    — Colab notebook that runs the full pipeline
 ├── data/
-│   ├── raw/                  — original downloaded dataset (created after prepare_data.py)
-│   └── processed/            — tokenized Arrow dataset ready for training (created after prepare_data.py)
+│   ├── raw/                  — original downloaded dataset
+│   └── processed/            — tokenized Arrow dataset ready for training
 └── outputs/
-    ├── checkpoints/          — saved automatically every epoch (created during training)
-    └── final_adapter/        — final LoRA weights after training (created after training)
+    ├── checkpoints/          — saved automatically every epoch
+    └── final_adapter/        — final LoRA weights after training
 ```
 
 ---
@@ -117,16 +115,16 @@ The loss drops consistently throughout training with no signs of overfitting, co
 
 ```bash
 git clone https://github.com/IyadKouloughli/Qwen2.5-Coder-1.5B-QLoRA-Finetuning
-cd Qwen2.5-Coder-1.5B-QLoRA-Finetuning
+cd qwen-finetune
 ```
 
 ### 2. Upload to Google Drive
 
-Upload the cloned repository folder to your Google Drive root. The folder structure will be preserved.
+Upload the entire `qwen-finetune/` folder to your Google Drive root.
 
 ### 3. Open the notebook on Colab
 
-Open `notebooks/colab_runner.ipynb` directly from your Google Drive.
+Open `notebooks/colab_runner.ipynb` in Google Colab.
 Set runtime to **T4 GPU**: Runtime → Change runtime type → T4 GPU.
 
 ### 4. Set your HuggingFace token
