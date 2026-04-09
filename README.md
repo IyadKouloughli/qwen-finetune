@@ -114,7 +114,7 @@ The loss drops consistently throughout training with no signs of overfitting, co
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/IyadKouloughli/Qwen2.5-Coder-1.5B-QLoRA-Finetuning
+git clone https://github.com/IyadKouloughli/qwen-finetune
 cd qwen-finetune
 ```
 
